@@ -1,0 +1,5 @@
+if(EXISTS "/home/r0n1n4mz/Documents/OPP_C++/Lab7_CPP/build/run_test[1]_tests.cmake")
+  include("/home/r0n1n4mz/Documents/OPP_C++/Lab7_CPP/build/run_test[1]_tests.cmake")
+else()
+  add_test(run_test_NOT_BUILT run_test_NOT_BUILT)
+endif()

@@ -1,6 +1,6 @@
 #include <gtest/gtest.h>
 #include <sstream>
-#include "Circle.h" // Use quotes for local headers
+#include "../include/Lab7_CPP/Circle.h"
 
 TEST(CircleTest, DefaultConstructor) {
     Circle circle;
@@ -12,8 +12,8 @@ TEST(CircleTest, DefaultConstructor) {
 TEST(CircleTest, ParameterizedConstructorRadiusOnly) {
     Circle circle(5.0);
     EXPECT_DOUBLE_EQ(circle.getR(), 5.0);
-    EXPECT_NEAR(circle.calculateS(), 78.5398, 1e-4);
-    EXPECT_NEAR(circle.calculateL(), 31.4159, 1e-4);
+    EXPECT_NEAR(circle.computeS(), 78.5398, 1e-4);
+    EXPECT_NEAR(circle.computeL(), 31.4159, 1e-4);
 }
 
 TEST(CircleTest, ParameterizedConstructorAllValues) {
@@ -41,8 +41,8 @@ TEST(CircleTest, InputOutputOperators) {
     input >> circle;
     
     EXPECT_DOUBLE_EQ(circle.getR(), 5.0);
-    EXPECT_NEAR(circle.calculateS(), 78.5398, 1e-4);
-    EXPECT_NEAR(circle.calculateL(), 31.4159, 1e-4);
+    EXPECT_NEAR(circle.computeS(), 78.5398, 1e-4);
+    EXPECT_NEAR(circle.computeL(), 31.4159, 1e-4);
 
     std::ostringstream output;
     output << circle;

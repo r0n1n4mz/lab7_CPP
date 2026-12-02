@@ -15,7 +15,13 @@ FetchContent_MakeAvailable(googletest)
 
 enable_testing()
 
-add_executable(run_test main_test.cpp)
+add_executable(run_test
+    main_test.cpp
+    ../src/Circle.cpp
+    ../src/Radius.cpp
+)
+
+target_include_directories(run_test PRIVATE ../include/Lab7_CPP)
 target_link_libraries(run_test GTest::gtest_main)
 
 include(GoogleTest)

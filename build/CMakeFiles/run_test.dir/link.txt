@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/run_test.dir/main_test.cpp.o CMakeFiles/run_test.dir/home/r0n1n4mz/Documents/OPP_C++/Lab7_CPP/src/Circle.cpp.o CMakeFiles/run_test.dir/home/r0n1n4mz/Documents/OPP_C++/Lab7_CPP/src/Radius.cpp.o -o run_test  lib/libgtest_main.a lib/libgtest.a 
