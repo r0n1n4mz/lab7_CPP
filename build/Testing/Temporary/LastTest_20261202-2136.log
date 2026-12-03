@@ -1,3 +1,29 @@
-Start testing: Dec 03 00:06 EET
+Start testing: Dec 03 00:11 EET
 ----------------------------------------------------------
-End testing: Dec 03 00:06 EET
+2/5 Testing: CircleTest.ParameterizedConstructorRadiusOnly
+2/5 Test: CircleTest.ParameterizedConstructorRadiusOnly
+Command: "/home/r0n1n4mz/Documents/OPP_C++/Lab7_CPP/build/run_test" "--gtest_filter=CircleTest.ParameterizedConstructorRadiusOnly" "--gtest_also_run_disabled_tests"
+Directory: /home/r0n1n4mz/Documents/OPP_C++/Lab7_CPP/build
+"CircleTest.ParameterizedConstructorRadiusOnly" start time: Dec 03 00:11 EET
+Output:
+----------------------------------------------------------
+Note: Google Test filter = CircleTest.ParameterizedConstructorRadiusOnly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CircleTest
+[ RUN      ] CircleTest.ParameterizedConstructorRadiusOnly
+[       OK ] CircleTest.ParameterizedConstructorRadiusOnly (0 ms)
+[----------] 1 test from CircleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CircleTest.ParameterizedConstructorRadiusOnly" end time: Dec 03 00:11 EET
+"CircleTest.ParameterizedConstructorRadiusOnly" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 03 00:11 EET

@@ -21,14 +21,42 @@
 	TotalVirtualMemory="4946"
 	TotalPhysicalMemory="5797"
 	LogicalProcessorsPerPhysical="2"
-	ProcessorClockFrequency="3178.22"
+	ProcessorClockFrequency="1367.44"
 	>
 	<Testing>
-		<StartDateTime>Dec 03 00:06 EET</StartDateTime>
-		<StartTestTime>1796249164</StartTestTime>
-		<TestList/>
-		<EndDateTime>Dec 03 00:06 EET</EndDateTime>
-		<EndTestTime>1796249164</EndTestTime>
+		<StartDateTime>Dec 03 00:11 EET</StartDateTime>
+		<StartTestTime>1796249479</StartTestTime>
+		<TestList>
+			<Test>./CircleTest.ParameterizedConstructorRadiusOnly</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>CircleTest.ParameterizedConstructorRadiusOnly</Name>
+			<Path>.</Path>
+			<FullName>./CircleTest.ParameterizedConstructorRadiusOnly</FullName>
+			<FullCommandLine>/home/r0n1n4mz/Documents/OPP_C++/Lab7_CPP/build/run_test "--gtest_filter=CircleTest.ParameterizedConstructorRadiusOnly" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.00690577</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/home/r0n1n4mz/Documents/OPP_C++/Lab7_CPP/build/run_test "--gtest_filter=CircleTest.ParameterizedConstructorRadiusOnly" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyVUL3KAkEM7PcpUmpxh7aCxYeKhaByanVcsXpRFvYSyWYVfXpPj88/EHSqkEySmZmyYg/GzDuPsMSgsHVeUaAPAycbj9deOrdiK6zb7ozlgCmoxI2yZLZ0MczIn0zev6OALBI52kEX9HZSuPqvQ3SKqcmTOwoYe15b38yRDk6YKqSai5rE/Rv5+eZDoskhW03hhuJX6c0azCa/rkKrA1VofyOwoYKyWt823/lXtJKUfKTXdD+lCmIpff1TW5v/LRaj4TWVhpuaC0NToog=</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<EndDateTime>Dec 03 00:11 EET</EndDateTime>
+		<EndTestTime>1796249479</EndTestTime>
 		<ElapsedMinutes>0</ElapsedMinutes>
 	</Testing>
 </Site>

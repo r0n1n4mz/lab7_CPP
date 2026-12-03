@@ -1,3 +1,13 @@
+#pragma once
+
+#include <stdexcept>
+#include <string>
+
+class CircleError : public std::runtime_error {
+public:
+    explicit CircleError(const std::string& msg) : std::runtime_error(msg) {}
+};
+
 class Radius{
     private:
         double radius;

@@ -3,15 +3,15 @@
 
 
 Circle::Circle(){
-    this->S = Circle::computeS(Circle::getR());
-    this->L = Circle::computeL(Circle::getR());
-    this->r = 1;
+    this->S = 0.0;
+    this->L = 0.0;
+    this->r = Radius();
 }
 
 Circle::Circle(double r){
     this->r.setRadius(r);
-    this->L = computeL();
     this->S = computeS();
+    this->L = computeL();
 }
 
 Circle::Circle( double S, double L, Radius r){
@@ -63,19 +63,19 @@ double Circle::computeL(){
 }
 
 std::istream& operator>>(std::istream& in, Circle& circle){
-    double l1, s1, r1;
-    if(in >> l1 >> s1 >> r1){
-        circle.setL(l1);
-        circle.setS(s1);
+    double r1;
+    if(in >> r1){
         circle.setR(r1);
+        circle.setS(circle.computeS());
+        circle.setL(circle.computeL());
     }
 
     return in;
 };
 
 std::ostream& operator<<(std::ostream& out, const Circle& circle){
-    out << "Length: " << circle.L
-        << ", area: " << circle.S
-        <<", radius: "<< circle.r.getRadius();
+    out << "Circle: Radius = " << circle.r.getRadius()
+        << ", Area = " << circle.S
+        << ", Circumference = " << circle.L;
     return out;
 };

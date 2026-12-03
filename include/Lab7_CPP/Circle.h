@@ -1,11 +1,7 @@
+#pragma once
+
 #include "Radius.h"
 #include <iostream>
-#include <string>
-
-class CircleError : public std::runtime_error {
-public:
-    explicit CircleError(const std::string& msg) : std::runtime_error(msg) {}
-};
 
 class Circle {
     private:

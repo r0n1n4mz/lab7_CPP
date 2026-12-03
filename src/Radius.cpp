@@ -5,7 +5,7 @@ Radius::Radius() {
 }
 
 Radius::Radius(double r) {
-    this->radius = r;
+    setRadius(r);
 }
 
 double Radius::getRadius() const{
@@ -13,5 +13,9 @@ double Radius::getRadius() const{
 }
 
 void Radius::setRadius(double r){
+    if (r < 0) {
+        throw CircleError(
+            "Invalid radius value. Unfortunately you could create a object with a negative value. Please use a positive values.");
+    }
     this->radius = r;
 }
